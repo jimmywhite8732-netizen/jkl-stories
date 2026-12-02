@@ -1,9 +1,9 @@
 {
- "headline": "Your pre-approval has an <em>expiration date</em>",
- "stat": "30-60",
- "stat_label": "days: how long a<br>pre-approval letter<br>typically stays valid",
- "takeaway": "Get pre-approved when you're ready to tour homes, not months early. Expired? It can usually be refreshed.",
- "source": "CFPB, Get a preapproval letter (updated Dec 2024)",
- "cta_line": "House hunting soon?",
- "keyword": "READY"
+ "headline": "Inspection vs. appraisal: <em>not the same thing</em>",
+ "stat": "3",
+ "stat_label": "days before closing:<br>latest you get your<br>free appraisal copy",
+ "takeaway": "The appraisal checks value for the lender. An inspection checks the home's condition for you. Get both.",
+ "source": "CFPB, What are appraisals and why do I need to look at them? (updated Mar 2025)",
+ "cta_line": "Under contract soon?",
+ "keyword": "INSPECT"
 }
