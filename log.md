@@ -32,3 +32,4 @@
 | 2026-11-27 | NEWS | New-home sales just jumped in October (U.S. new single-family home sales +14.2% m/m in Oct to 701,000 SAAR, +7.5% y/y; median new-home price -3.2% y/y; 8.0 months supply) | NAHB / U.S. Census New Residential Sales via NAHB press release & HousingWire (Nov 25) | NEWHOME |
 | 2026-11-30 | EDU | Shop lenders without hurting your credit (45-day window: multiple mortgage lender credit checks recorded as a single inquiry) | CFPB, What happens when a mortgage lender checks my credit? (last reviewed Aug 28, 2026) | SHOP |
 | 2026-12-01 | NEWS | A Fed rate hike looks all but certain (Fed decides Dec 9; traders see a hike as a certainty, ~8% odds of a half-point move, per CME FedWatch) | Reuters via Business Standard (Dec 1) / CME FedWatch | FEDHIKE |
+| 2026-12-02 | EDU | Your pre-approval has an expiration date (pre-approval letters typically expire in 30 to 60 days) | CFPB, Get a preapproval letter (page last modified Dec 12, 2024) | READY |
