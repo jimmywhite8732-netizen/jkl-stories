@@ -50,6 +50,8 @@ queued in Metricool to auto-publish at **8:00am CT**.
 - **No specific mortgage rates, APRs, payment amounts, down payment amounts or loan terms.**
   Say "rates eased" / "rates rose", never "7.14%". (Avoids Reg Z trigger terms.)
 - No promises or guarantees ("you will qualify", "lowest rate").
+- Don't call any fee, cost or service "free" or "no charge" (e.g. "free appraisal copy"), even if
+  the source says so (Jimmy's call, Dec 2 2026).
 - No NMLS line needed on the slide (it is on the profile).
 - Never invent or round a statistic beyond what the source states.
 
